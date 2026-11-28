@@ -1,1 +1,157 @@
 
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Novento Commerce — Proyecto de comercio electrónico europeo.">
+<title>Novento Commerce | European E-Commerce</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#f6f7fa;color:#14243a;line-height:1.7}
+header{background:#101e30;color:white;padding:22px 6%;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:15px}
+.logo{font-size:25px;font-weight:800;letter-spacing:5px}
+.logo small{display:block;font-size:10px;letter-spacing:6px;color:#d4b77b}
+nav{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-size:14px}
+button{cursor:pointer;font:inherit}
+.lang{border:1px solid #d4b77b;color:white;background:transparent;border-radius:6px;padding:5px 12px}
+.hero{min-height:570px;padding:100px 8%;display:flex;align-items:center;color:white;background:linear-gradient(90deg,rgba(10,24,42,.96),rgba(10,24,42,.48)),url('https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1800&q=85') center/cover}
+.hero-content{max-width:680px}
+.eyebrow{font-size:12px;letter-spacing:4px;color:#d4b77b;font-weight:bold}
+h1{font-size:clamp(42px,6vw,78px);line-height:1.1;margin:24px 0}
+.hero p{font-size:19px;color:#e0e5ec;max-width:560px}
+.btn{display:inline-block;background:#d4b77b;color:#101e30;padding:14px 26px;border-radius:6px;text-decoration:none;font-weight:bold;margin-top:30px}
+section{padding:80px 7%}
+.heading{text-align:center;max-width:750px;margin:0 auto 45px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:15px;line-height:1.2}
+.heading p{color:#657184}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:25px;max-width:1200px;margin:auto}
+.card{background:white;border-radius:12px;overflow:hidden;box-shadow:0 8px 30px #14243a0d;transition:transform .25s}
+.card:hover{transform:translateY(-6px)}
+.card img{width:100%;height:220px;object-fit:cover}
+.card-content{padding:25px}
+.card h3{font-size:23px;margin-bottom:8px}
+.card p{color:#657184}
+.about{background:white}
+.features{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:30px;max-width:1100px;margin:auto}
+.feature{border-left:3px solid #d4b77b;padding:15px 22px}
+.feature h3{margin-bottom:10px}
+.partner{background:#14243a;color:white;text-align:center}
+.partner p{max-width:750px;margin:20px auto;color:#c7d2e1}
+.status{display:inline-block;border:1px solid #d4b77b;border-radius:20px;padding:6px 18px;font-size:12px;color:#d4b77b;margin-top:20px}
+footer{background:#0b1524;color:#aab8ca;text-align:center;padding:35px 7%;font-size:13px}
+footer strong{color:white;letter-spacing:3px}
+@media(max-width:600px){
+header{justify-content:center;text-align:center}
+nav{justify-content:center}
+.hero{min-height:500px;padding:65px 7%}
+section{padding:55px 6%}
+}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">NOVENTO<small>COMMERCE</small></div>
+<nav>
+<a href="#home" data-es="Inicio" data-en="Home">Inicio</a>
+<a href="#categories" data-es="Categorías" data-en="Categories">Categorías</a>
+<a href="#about" data-es="Nosotros" data-en="About us">Nosotros</a>
+<a href="#partners" data-es="Proveedores" data-en="Partners">Proveedores</a>
+<button class="lang" id="language">EN</button>
+</nav>
+</header>
+
+<main>
+<div class="hero" id="home">
+<div class="hero-content">
+<div class="eyebrow">EUROPEAN E-COMMERCE</div>
+<h1>Smart Products.<br>Better Living.</h1>
+<p data-es="Un proyecto de comercio electrónico orientado a descubrir productos prácticos y de calidad para el mercado europeo." data-en="An e-commerce project focused on discovering practical, quality products for the European market.">Un proyecto de comercio electrónico orientado a descubrir productos prácticos y de calidad para el mercado europeo.</p>
+<a class="btn" href="#partners" data-es="Colaborar con nosotros" data-en="Partner with us">Colaborar con nosotros</a>
+</div>
+</div>
+
+<section id="categories">
+<div class="heading">
+<div class="eyebrow">NOVENTO COLLECTION</div>
+<h2 data-es="Nuestras áreas de interés" data-en="Our areas of interest">Nuestras áreas de interés</h2>
+<p data-es="Exploramos categorías de productos que aportan valor a la vida cotidiana." data-en="Exploring product categories that bring value to everyday life.">Exploramos categorías de productos que aportan valor a la vida cotidiana.</p>
+</div>
+<div class="grid">
+<article class="card">
+<img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=800&q=80" alt="Hogar" loading="lazy">
+<div class="card-content">
+<h3 data-es="Hogar y decoración" data-en="Home and living">Hogar y decoración</h3>
+<p data-es="Organización, decoración y soluciones para el hogar." data-en="Organization, decoration and everyday home solutions.">Organización, decoración y soluciones para el hogar.</p>
+</div>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1548199973-03cce0bbc87b?auto=format&fit=crop&w=800&q=80" alt="Mascotas" loading="lazy">
+<div class="card-content">
+<h3 data-es="Mascotas" data-en="Pet accessories">Mascotas</h3>
+<p data-es="Accesorios prácticos para nuestros compañeros." data-en="Practical accessories for our companions.">Accesorios prácticos para nuestros compañeros.</p>
+</div>
+</article>
+<article class="card">
+<img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=800&q=80" alt="Oficina" loading="lazy">
+<div class="card-content">
+<h3 data-es="Oficina y estilo de vida" data-en="Office and lifestyle">Oficina y estilo de vida</h3>
+<p data-es="Productos funcionales para el trabajo y el día a día." data-en="Functional products for work and everyday life.">Productos funcionales para el trabajo y el día a día.</p>
+</div>
+</article>
+</div>
+</section>
+
+<section class="about" id="about">
+<div class="heading">
+<h2 data-es="Sobre Novento Commerce" data-en="About Novento Commerce">Sobre Novento Commerce</h2>
+<p data-es="Somos un proyecto de comercio electrónico en fase de preparación, con base en España y enfoque en marketplaces europeos." data-en="We are an e-commerce project in development, based in Spain and focused on European marketplaces.">Somos un proyecto de comercio electrónico en fase de preparación, con base en España y enfoque en marketplaces europeos.</p>
+</div>
+<div class="features">
+<div class="feature">
+<h3 data-es="Mercado europeo" data-en="European market">Mercado europeo</h3>
+<p data-es="Nuestro objetivo es operar en los principales marketplaces de Europa." data-en="Our goal is to operate across leading European marketplaces.">Nuestro objetivo es operar en los principales marketplaces de Europa.</p>
+</div>
+<div class="feature">
+<h3 data-es="Selección de productos" data-en="Product selection">Selección de productos</h3>
+<p data-es="Buscamos productos útiles, competitivos y de calidad." data-en="We seek useful, competitive and quality products.">Buscamos productos útiles, competitivos y de calidad.</p>
+</div>
+<div class="feature">
+<h3 data-es="Colaboración" data-en="Partnerships">Colaboración</h3>
+<p data-es="Queremos establecer relaciones duraderas con proveedores fiables." data-en="We aim to build lasting relationships with reliable suppliers.">Queremos establecer relaciones duraderas con proveedores fiables.</p>
+</div>
+</div>
+</section>
+
+<section class="partner" id="partners">
+<div class="eyebrow">BUSINESS PARTNERSHIPS</div>
+<h2 data-es="Crezcamos juntos" data-en="Let's grow together">Crezcamos juntos</h2>
+<p data-es="Estamos interesados en colaborar con fabricantes, mayoristas y distribuidores que ofrezcan soluciones de logística y dropshipping para el mercado europeo." data-en="We are interested in working with manufacturers, wholesalers and distributors offering logistics and dropshipping solutions for the European market.">Estamos interesados en colaborar con fabricantes, mayoristas y distribuidores que ofrezcan soluciones de logística y dropshipping para el mercado europeo.</p>
+<div class="status" data-es="Proyecto en desarrollo · España" data-en="Project in development · Spain">Proyecto en desarrollo · España</div>
+</section>
+</main>
+
+<footer>
+<strong>NOVENTO COMMERCE</strong>
+<p>European E-Commerce Project · Spain</p>
+<p>© <span id="year"></span> Novento Commerce</p>
+</footer>
+
+<script>
+let language = 'es';
+const toggle = document.getElementById('language');
+toggle.addEventListener('click', () => {
+language = language === 'es' ? 'en' : 'es';
+document.documentElement.lang = language;
+document.querySelectorAll('[data-es][data-en]').forEach(element => {
+element.textContent = element.dataset[language];
+});
+toggle.textContent = language === 'es' ? 'EN' : 'ES';
+});
+document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
+
